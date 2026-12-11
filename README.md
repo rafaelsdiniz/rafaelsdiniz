@@ -30,7 +30,8 @@ I also work independently through [rafaeldiniz.dev](https://www.rafaeldiniz.dev)
 
 <img align="right" width="38%" src="https://raw.githubusercontent.com/rafaelsdiniz/PrazoCerto-Quarkus/main/docs/img/premio-fieto.jpeg" alt="Receiving the first place trophy at the 7th FIETO Innovation Award">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/icons/trophy-dark.svg"><img src="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/icons/trophy-light.svg" width="18" height="18" align="absmiddle" alt=""></picture> &nbsp;**Prazo Certo**<br>
+<a href="https://github.com/rafaelsdiniz/PrazoCerto-Quarkus"><img src="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/logos/prazo.png" width="32" height="32" align="absmiddle" alt="Prazo Certo"></a> &nbsp; **Prazo Certo**
+
 First place at the 7th FIETO Innovation Award, University category, 2026.
 
 Tax deadlines, documents and state revenue notices for accounting firms in one portal, with AI that reads tax slips. Built with Quarkus, Angular and PostgreSQL.
@@ -41,25 +42,25 @@ Tax deadlines, documents and state revenue notices for accounting firms in one p
 
 ### Selected work
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/icons/medal-dark.svg"><img src="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/icons/medal-light.svg" width="18" height="18" align="absmiddle" alt=""></picture> &nbsp; **[Palmas Judô Clube](https://www.palmasjudoclube.com.br/)**, management system and website, 2025
+<a href="https://www.palmasjudoclube.com.br/"><img src="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/logos/judo.png" width="32" height="32" align="absmiddle" alt="Palmas Judô Clube"></a> &nbsp; **[Palmas Judô Clube](https://www.palmasjudoclube.com.br/)**, management system and website, 2025
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/icons/leaf-dark.svg"><img src="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/icons/leaf-light.svg" width="18" height="18" align="absmiddle" alt=""></picture> &nbsp; **[CIGMA](https://cigma.to.gov.br/)**, environmental data platform for the state of Tocantins, 2026
+<a href="https://cigma.to.gov.br/"><img src="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/logos/cigma.png" width="32" height="32" align="absmiddle" alt="CIGMA"></a> &nbsp; **[CIGMA](https://cigma.to.gov.br/)**, environmental data platform for the state of Tocantins, 2026
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/icons/calculator-dark.svg"><img src="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/icons/calculator-light.svg" width="18" height="18" align="absmiddle" alt=""></picture> &nbsp; **[Diniz Contabilidade](https://www.dinizcontabilidade.com/)**, institutional website, 2025
+<a href="https://www.dinizcontabilidade.com/"><img src="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/logos/diniz.png" width="32" height="32" align="absmiddle" alt="Diniz Contabilidade"></a> &nbsp; **[Diniz Contabilidade](https://www.dinizcontabilidade.com/)**, institutional website, 2025
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/icons/file-text-dark.svg"><img src="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/icons/file-text-light.svg" width="18" height="18" align="absmiddle" alt=""></picture> &nbsp; **[Pactus Contabilidade](https://pactuscontabilidade.com.br/)**, institutional website, 2025
+<a href="https://pactuscontabilidade.com.br/"><img src="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/logos/pactus.png" width="32" height="32" align="absmiddle" alt="Pactus Contabilidade"></a> &nbsp; **[Pactus Contabilidade](https://pactuscontabilidade.com.br/)**, institutional website, 2025
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/icons/scale-dark.svg"><img src="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/icons/scale-light.svg" width="18" height="18" align="absmiddle" alt=""></picture> &nbsp; **[Moreira Delmiro Advocacia](https://moreiradelmiroadvocacia.com.br/)**, institutional website, 2025
+<a href="https://moreiradelmiroadvocacia.com.br/"><img src="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/logos/moreira.png" width="32" height="32" align="absmiddle" alt="Moreira Delmiro Advocacia"></a> &nbsp; **[Moreira Delmiro Advocacia](https://moreiradelmiroadvocacia.com.br/)**, institutional website, 2025
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/icons/landmark-dark.svg"><img src="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/icons/landmark-light.svg" width="18" height="18" align="absmiddle" alt=""></picture> &nbsp; **[WSC Contabilidade](https://www.wsccontabilidade.com.br/)**, website and content dashboard, 2026
+<a href="https://www.wsccontabilidade.com.br/"><img src="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/logos/wsc.png" width="32" height="32" align="absmiddle" alt="WSC Contabilidade"></a> &nbsp; **[WSC Contabilidade](https://www.wsccontabilidade.com.br/)**, website and content dashboard, 2026
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/icons/flower-2-dark.svg"><img src="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/icons/flower-2-light.svg" width="18" height="18" align="absmiddle" alt=""></picture> &nbsp; **[Nina-Flor Pousada](https://www.pousadaninaflor.com.br/)**, website with booking flow, 2026
+<a href="https://www.pousadaninaflor.com.br/"><img src="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/logos/nina.png" width="32" height="32" align="absmiddle" alt="Nina-Flor Pousada"></a> &nbsp; **[Nina-Flor Pousada](https://www.pousadaninaflor.com.br/)**, website with booking flow, 2026
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/icons/chart-line-dark.svg"><img src="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/icons/chart-line-light.svg" width="18" height="18" align="absmiddle" alt=""></picture> &nbsp; **[Plenus Gestão Financeira](https://www.plenusgestaofinanceira.com.br/)**, institutional website, 2026
+<a href="https://www.plenusgestaofinanceira.com.br/"><img src="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/logos/plenus.png" width="32" height="32" align="absmiddle" alt="Plenus Gestão Financeira"></a> &nbsp; **[Plenus Gestão Financeira](https://www.plenusgestaofinanceira.com.br/)**, institutional website, 2026
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/icons/bed-double-dark.svg"><img src="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/icons/bed-double-light.svg" width="18" height="18" align="absmiddle" alt=""></picture> &nbsp; **[Garden Hotel Cristalândia](https://www.gardenhotelcristalandia.com.br/)**, hotel website, 2025
+<a href="https://www.gardenhotelcristalandia.com.br/"><img src="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/logos/garden.png" width="32" height="32" align="absmiddle" alt="Garden Hotel Cristalândia"></a> &nbsp; **[Garden Hotel Cristalândia](https://www.gardenhotelcristalandia.com.br/)**, hotel website, 2025
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/icons/building-2-dark.svg"><img src="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/icons/building-2-light.svg" width="18" height="18" align="absmiddle" alt=""></picture> &nbsp; **[Absoluto Residence](https://absolutoresidence.com.br/)**, landing page, 2024
+<a href="https://absolutoresidence.com.br/"><img src="https://raw.githubusercontent.com/rafaelsdiniz/rafaelsdiniz/main/assets/logos/absoluto.png" width="32" height="32" align="absmiddle" alt="Absoluto Residence"></a> &nbsp; **[Absoluto Residence](https://absolutoresidence.com.br/)**, landing page, 2024
 
 <br>
 
